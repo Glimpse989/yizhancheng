@@ -203,7 +203,7 @@ Sitemap: ${ORIGIN}/sitemap.xml
 `;
 fs.writeFileSync(path.join(DIST, 'robots.txt'), robots, 'utf8');
 
-fs.writeFileSync(path.join(DIST, '_redirects'), '/* /index.html 200\n', 'utf8');
+//fs.writeFileSync(path.join(DIST, '_redirects'), '/* /index.html 200\n', 'utf8');
 
 console.log(`[gen-seo] 生成 ${count} 个路由页面 + sitemap.xml + robots.txt`);
 if (IS_PLACEHOLDER) {
