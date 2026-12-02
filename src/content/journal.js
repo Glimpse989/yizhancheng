@@ -1,6 +1,6 @@
 const BASE = '/assets/images/';
 
-export const posts = [ … ].sort((a, b) => String(b.date).localeCompare(String(a.date)));
+export const posts = [ … ];
   {
     slug: 'why-i-started',
     title: '我为什么开始画画',
