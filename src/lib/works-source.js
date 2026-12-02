@@ -38,9 +38,7 @@ export function useWorks() {
       if (!res.ok || !res.data || !Array.isArray(res.data.works) || !res.data.works.length) return;
       const fromDb = res.data.works.map(normalizeWork);
       const seen = new Set(fromDb.map((w) => w.slug));
-      const merged = [...fromDb, ...staticWorks.filter((w) => !seen.has(w.slug))];
-merged.sort((a, b) => String(b.date).localeCompare(String(a.date)));
-setItems(merged);
+      setItems([...fromDb, ...staticWorks.filter((w) => !seen.has(w.slug))]);
     });
     return () => {
       alive = false;
